@@ -1,0 +1,9 @@
+.venv/
+data/
+models/
+*.pkl
+*.parquet
+*.pcap
+__pycache__/
+.ipynb_checkpoints/
+.env
