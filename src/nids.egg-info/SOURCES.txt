@@ -1,8 +1,0 @@
-README.md
-pyproject.toml
-src/nids/__init__.py
-src/nids.egg-info/PKG-INFO
-src/nids.egg-info/SOURCES.txt
-src/nids.egg-info/dependency_links.txt
-src/nids.egg-info/top_level.txt
-src/nids/data/__init__.py

@@ -6,4 +6,4 @@ models/
 *.pcap
 __pycache__/
 .ipynb_checkpoints/
-.env
+.env*.egg-info/
