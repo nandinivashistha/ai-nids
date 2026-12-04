@@ -1,0 +1,6 @@
+held_out,n_attack,auc_xgboost,auc_isoforest,iso_detect_rate,iso_fpr
+DoS/DDoS,321759,0.9493,0.8672,0.4937,0.02136
+PortScan,1956,0.927,0.6353,0.0107,0.02136
+Brute force,9150,0.8499,0.6879,0.0,0.02136
+Web attacks,2143,0.9826,0.5933,0.0,0.02136
+Bot,1437,0.8674,0.5523,0.0056,0.02136

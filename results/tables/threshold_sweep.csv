@@ -1,0 +1,26 @@
+held_out,target_fpr,threshold,detection_rate
+DoS/DDoS,0.001,0.4104,0.0176
+DoS/DDoS,0.005,0.0991,0.0491
+DoS/DDoS,0.01,0.043,0.1179
+DoS/DDoS,0.02,0.0064,0.3427
+DoS/DDoS,0.05,0.0003,0.6695
+PortScan,0.001,0.9184,0.0343
+PortScan,0.005,0.8588,0.0486
+PortScan,0.01,0.7824,0.0721
+PortScan,0.02,0.4584,0.1345
+PortScan,0.05,0.0374,0.4668
+Brute force,0.001,0.9193,0.0001
+Brute force,0.005,0.8863,0.0001
+Brute force,0.01,0.7963,0.0001
+Brute force,0.02,0.3588,0.0019
+Brute force,0.05,0.0102,0.0198
+Web attacks,0.001,0.9095,0.0037
+Web attacks,0.005,0.8381,0.3906
+Web attacks,0.01,0.7191,0.7984
+Web attacks,0.02,0.5022,0.8437
+Web attacks,0.05,0.0201,0.888
+Bot,0.001,0.8914,0.0
+Bot,0.005,0.808,0.0
+Bot,0.01,0.7635,0.0
+Bot,0.02,0.5571,0.0
+Bot,0.05,0.0147,0.0028

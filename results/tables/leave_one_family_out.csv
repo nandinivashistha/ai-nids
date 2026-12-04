@@ -1,0 +1,6 @@
+held_out,n_attack,detection_rate,fpr
+DoS/DDoS,321759,0.0154,0.00064
+PortScan,1956,0.1212,0.01955
+Brute force,9150,0.0017,0.01871
+Web attacks,2143,0.8441,0.02025
+Bot,1437,0.0,0.02129

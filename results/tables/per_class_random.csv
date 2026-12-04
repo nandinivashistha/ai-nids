@@ -1,0 +1,15 @@
+Label,n,detected,detection_rate
+Bot,432,254,0.588
+DDoS,38552,38545,0.9998
+DoS GoldenEye,3058,3056,0.9993
+DoS Hulk,51733,51699,0.9993
+DoS Slowhttptest,1555,1548,0.9955
+DoS slowloris,1663,1657,0.9964
+FTP-Patator,1803,1799,0.9978
+Heartbleed,3,3,1.0
+Infiltration,13,11,0.8462
+PortScan,589,549,0.9321
+SSH-Patator,992,989,0.997
+Web Attack - Brute Force,463,446,0.9633
+Web Attack - Sql Injection,7,6,0.8571
+Web Attack - XSS,209,196,0.9378

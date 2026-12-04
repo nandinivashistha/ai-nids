@@ -1,0 +1,6 @@
+Label,n,detected,detection_rate
+DDoS,90641,90459,0.998
+DoS slowloris,5,0,0.0
+Heartbleed,11,0,0.0
+Infiltration,18,0,0.0
+SSH-Patator,1641,1599,0.9744
