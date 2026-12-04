@@ -93,3 +93,44 @@ target false positive rate on benign test traffic.
 Thresholds were chosen on the benign test set, so these are best-case numbers.
 Recalibration helps for attacks that resemble known ones, but brute-force and
 bot traffic stay nearly invisible at any threshold.
+
+## How to reproduce
+
+Requires Python 3.10+.
+
+```bash
+git clone https://github.com/nandinivashistha/ai-nids.git
+cd ai-nids
+python -m venv .venv
+source .venv/Scripts/activate      # Windows Git Bash; use .venv/bin/activate on Mac/Linux
+pip install -r requirements.txt
+pip install -e .
+```
+
+Download `GeneratedLabelledFlows.zip` from the
+[CIC-IDS2017 page](https://www.unb.ca/cic/datasets/ids-2017.html) and extract
+the CSVs into `data/raw/` (subfolders are fine). Then run:
+
+```bash
+python -m pytest                        # leakage tests
+python scripts/prepare_data.py          # load, clean, save parquet
+python scripts/train_baseline.py        # experiment 1
+python scripts/train_holdout.py         # experiment 2
+python scripts/train_anomaly.py         # experiment 3
+python scripts/threshold_sweep.py       # experiment 4
+```
+
+Result tables are written to `results/tables/`. The raw data and the cleaned
+parquet file are not committed because of their size.
+
+## Project structure
+
+```
+ai-nids/
+├── src/nids/data/       # load.py, clean.py, split.py
+├── scripts/             # one script per experiment
+├── tests/               # train/test leakage tests
+├── configs/             # feature_columns.json
+├── results/tables/      # CSV outputs of each experiment
+└── requirements.txt
+```
